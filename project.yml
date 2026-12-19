@@ -1,0 +1,20 @@
+name: TestApp
+options:
+  bundleIdPrefix: com.0legeant
+  deploymentTarget:
+    iOS: "17.0"
+targets:
+  TestApp:
+    type: application
+    platform: iOS
+    sources: [Sources]
+    scheme: {}
+    info:
+      path: Sources/Info.plist
+      properties:
+        UILaunchScreen: {}
+        UIFileSharingEnabled: true
+        LSSupportsOpeningDocumentsInPlace: true
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.0legeant.testapp
